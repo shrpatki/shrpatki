@@ -4,7 +4,8 @@
     ["about.html", "About"],
     ["research.html", "Research"],
     ["projects.html", "Projects"],
-    ["talks.html", "Talks"],
+    ["talks.html", "Papers & Talks"],
+    ["cv.html", "CV"],
     ["contact.html", "Contact"]
   ];
   var here = location.pathname.split("/").pop() || "index.html";
